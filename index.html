@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ProjectSnap</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>ProjectSnap</h1>
+    <p>Find micro-projects based on your skills!</p>
+
+    <!-- Searchable skill dropdown -->
+    <input type="text" id="skillSearch" placeholder="Type a skill..." onkeyup="filterSkills()">
+    <div id="skillDropdown" class="dropdown-content"></div>
+    <br>
+    <button onclick="getProjects()">Get Projects</button>
+
+    <div id="selectedSkills"></div>
+
+    <h2>Suggested Projects</h2>
+    <div id="projects"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
